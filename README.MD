@@ -1,5 +1,17 @@
 
-# Sales Analytics Project
+Sales Analytics Project Using Python
+
+Developed by Sambit Kumar Shaw
+ Data Analyst | Python | Pandas | NumPy | Data Visualization
+
+Project Overview
+
+The Sales Analytics Project focuses on analysing business sales data using Python to generate meaningful business insights and support data-driven decision-making.
+
+Author: Sambit Kumar Shaw
+Project Domain: Data Analytics
+Project Type: Exploratory Data Analysis (EDA)
+Technologies: Python, Pandas, NumPy, Matplotlib, Seaborn
 
 ## Project Overview
 
@@ -197,8 +209,15 @@ It also helped me understand how data analysis supports business decisions.
 
 ---
 
-**Author:** Sambit Kumar Shaw
+Author
 
-**Project:** Sales Analytics Using Python
+Sambit Kumar Shaw
+ Data Analyst
 
-**Domain:** Data Analytics
+Project: Sales Analytics Using Python
+
+Domain: Data Analytics
+
+Technical Skills: Python, SQL, Pandas, NumPy, Excel, Power BI
+
+Thank you for visiting my project!
